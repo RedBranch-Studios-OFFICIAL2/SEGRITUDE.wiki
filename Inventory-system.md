@@ -1,4 +1,5 @@
 Creator : Lonvoyager
+
 Namespace : Segritude.Inventory
 
 Description:
